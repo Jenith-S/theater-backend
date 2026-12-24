@@ -1,0 +1,6 @@
+@theater_HostAddress = http://localhost:5248
+
+GET {{theater_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
